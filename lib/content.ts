@@ -72,7 +72,7 @@ const fallbackProjects: Project[] = [
     title: "Arcture",
     categories: ["brand"],
     tags: { en: "Brand Identity • Design System", pt: "Identidade de Marca • Design System" },
-    cover: "/work/arcture.jpg",
+    cover: "/work/arcture.png",
     ...templateCase("Arcture"),
   },
   {
@@ -80,7 +80,7 @@ const fallbackProjects: Project[] = [
     title: "Ouro",
     categories: ["product"],
     tags: { en: "Product Design • AI Integration", pt: "Product Design • Integração IA" },
-    cover: "/work/ouro.jpg",
+    cover: "/work/ouro.png",
     ...templateCase("Ouro"),
   },
   {
@@ -88,7 +88,7 @@ const fallbackProjects: Project[] = [
     title: "VIA",
     categories: ["digital"],
     tags: { en: "Digital Experience • UX/UI", pt: "Experiência Digital • UX/UI" },
-    cover: "/work/via.jpg",
+    cover: "/work/via.png",
     ...templateCase("VIA"),
   },
   {
@@ -96,7 +96,7 @@ const fallbackProjects: Project[] = [
     title: "ONE",
     categories: ["product", "brand"],
     tags: { en: "Product Design • Brand Identity • AI Integration", pt: "Product Design • Identidade de Marca • Integração IA" },
-    cover: "/work/one.jpg",
+    cover: "/work/one.png",
     ...templateCase("ONE"),
   },
 ];

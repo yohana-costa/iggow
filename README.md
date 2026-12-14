@@ -34,16 +34,16 @@ Internamente todas as páginas ficam em `app/[lang]/…`; `next.config.ts` reesc
 
 ## Imagens dos projetos (Figma)
 
-Exporte as quatro capas da Home do Figma (Arcture, Ouro, VIA, ONE; 562 × 561, exportar em 2x) para:
+As quatro capas da Home do Figma (Arcture, Ouro, VIA, ONE; 562 × 561) estão em:
 
 ```
-public/work/arcture.jpg
-public/work/ouro.jpg
-public/work/via.jpg
-public/work/one.jpg
+public/work/arcture.png
+public/work/ouro.png
+public/work/via.png
+public/work/one.png
 ```
 
-Elas aparecem automaticamente no próximo build. Depois que os projetos forem cadastrados no Sanity, as capas passam a vir do CMS.
+Elas aparecem enquanto não houver projetos no Sanity. Depois que os projetos forem cadastrados no Sanity, as capas passam a vir do CMS.
 
 ## Sanity CMS
 
